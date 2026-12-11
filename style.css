@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+    color: #222;
+}
+
+.container {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h1 {
+    margin-bottom: 8px;
+    color: #2457a6;
+}
+
+header p {
+    color: #666;
+}
+
+.task-form {
+    display: flex;
+    gap: 10px;
+}
+
+.task-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 5px;
+    background: #2457a6;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #183f7d;
+}
+
+.task-area {
+    margin-top: 30px;
+}
+
+.task-area h2 {
+    font-size: 20px;
+}
+
+.empty {
+    padding: 20px;
+    text-align: center;
+    color: #777;
+    background: #f7f8fa;
+    border-radius: 5px;
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 10px;
+    margin-bottom: 10px;
+    background: #f7f8fa;
+    border-radius: 5px;
+}
+
+.task-list li.completed span {
+    color: #888;
+    text-decoration: line-through;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.actions a {
+    padding: 7px 10px;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.done-btn {
+    background: #238447;
+}
+
+.delete-btn {
+    background: #c43d3d;
+}
+
+footer {
+    margin-top: 30px;
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    .task-form {
+        flex-direction: column;
+    }
+
+    .task-list li {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
